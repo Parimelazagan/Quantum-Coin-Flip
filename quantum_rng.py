@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from typing import Sequence, TypeVar
 
+import numpy as np
 from qiskit import QuantumCircuit
 from qiskit.primitives import StatevectorSampler
 
@@ -67,7 +68,7 @@ def quantum_dice_roll(
         (bitstring, outcome, attempts)
     """
     qc = build_multi_bit_circuit(3)
-    sampler = StatevectorSampler(seed=seed)
+    sampler = StatevectorSampler(seed=np.random.default_rng(seed))
     attempts = 0
     while True:
         attempts += 1

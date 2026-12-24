@@ -1,6 +1,6 @@
 # Quantum Coin Flip & Random Bit Generator
 
-A Python & Qiskit implementation of **Project 2** from the Quantum Computing Internship Handbook. This project demonstrates how quantum superposition and measurement collapse generate truly unpredictable random bits, how multi-qubit registers produce uniform multi-bit numbers, and how those bits power practical mini-applications like a fair quantum die and a random item picker.
+A Python & Qiskit implementation of **Project 2** from the Quantum Computing Internship Handbook. This project demonstrates how quantum superposition and measurement collapse generate random bits, how multi-qubit registers produce uniform multi-bit numbers, and how those bits power practical mini-applications like a fair quantum die and a random item picker. Note that running on Qiskit's local `StatevectorSampler` simulator produces pseudo-random results using a classical RNG under the hood; true quantum randomness requires executing the circuit on real quantum hardware.
 
 ---
 

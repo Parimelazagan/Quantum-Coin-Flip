@@ -52,6 +52,12 @@ class TestQuantumRNG(unittest.TestCase):
         self.assertEqual(len(bits), 4)
         self.assertEqual(picked, items[idx])
 
+    def test_dice_roll_fair_six_seeds_no_hang(self) -> None:
+        for seed in range(40):
+            _, fair_val, attempts = quantum_dice_roll(fair_six=True, seed=seed)
+            self.assertTrue(1 <= fair_val <= 6)
+            self.assertGreaterEqual(attempts, 1)
+
 
 if __name__ == "__main__":
     unittest.main()
